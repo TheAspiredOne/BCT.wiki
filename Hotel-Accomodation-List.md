@@ -8,10 +8,10 @@ NOTE: for the hotels, we are really trying to cut cost by
 <br>
 
 
-##Star Lodge, Kamloops --- 29th Dec - 30th Dec (1 night)
- * Address: 775 Columbia St W, Kamloops, BC V2C 1K9
- * Phone: (250) 372-8235
- * $69/night (2 beds bedroom for the 5 of us) + $50/night (1 bed for jodie & her mum) 
+##Ranchland Inn, Kamloops --- 29th Dec - 30th Dec (1 night)
+ * Address: 2357 Trans Canada Hwy E, Kamloops, BC V2C 4A8
+ * Phone: (250) 828-8787
+ * $69/night (2 beds bedroom for the 5 of us) + $69/night (1 bed for jodie & her mum) 
  * total price for 5 of us : $69 * 1.15 = $79.35
    * price per person : $15.87
 <br>
