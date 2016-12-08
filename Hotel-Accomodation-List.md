@@ -27,7 +27,7 @@
 <br>
 <br>
 
-##Peninsula Motor Inn, Ucluelet --- 4th Jan - 5th Jan (1 nights)
+##Peninsula Motor Inn, Ucluelet --- 4th Jan - 5th Jan (1 night)
  * Address: 1648 Peninsula Rd, Ucluelet, BC V0R 3A0
  * Phone: (250) 726-7751
  * $60/night
