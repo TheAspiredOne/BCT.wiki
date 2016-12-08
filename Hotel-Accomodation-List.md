@@ -8,7 +8,7 @@ NOTE: for the hotels, we are really trying to cut cost by
 <br>
 
 
-##Howard Johnson Downtown, Kamloops --- 29th Dec - 30th Dec (1 night)
+##Howard Johnson, Kamloops --- 29th Dec - 30th Dec (1 night)
  * Address: 530 Columbia St, Kamloops, BC V2C 2V1
  * Phone: (250) 372-7761
  * $62/night (2 beds bedroom for the 5 of us) + $62/night (1 bed for jodie & her mum) 
