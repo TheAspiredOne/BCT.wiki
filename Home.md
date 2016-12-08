@@ -15,6 +15,9 @@ Welcome to the Central Planning Committee's(CPC) British Columbian Trip(BCT) wik
 
 [Ferry Schedule](https://github.com/TheAspiredOne/BCT/wiki/Ferry-Schedule)
 
+<br>
+<br>
+<br>
 #Total Cost 
 ###see hotel,vehicle,ferry cost breakdowns separately in the links above
  * Price for 5 of us : $2369.26 ($330.51 + $1147.35 + $891.40)
