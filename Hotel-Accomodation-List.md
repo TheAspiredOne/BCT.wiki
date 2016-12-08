@@ -1,9 +1,10 @@
-###Star Lodge, kamloops : 
+###Star Lodge, kamloops 
  * 29th Dec - 30th Dec (1 night)
  * $69/night (2 beds bedroom for the 5 of us) + $50/night (1 bed for jodie & her mum) 
  * total price for 5 of us : $69 * 1.15 = $79.35
    * price per person : $15.87
 <br>
+
 ###patricia hotel, vancouver (reservation name under tan)
  * 30th dec - 2nd jan (3 nights)
  * $139/night on new years eve, $84/night on the other days
