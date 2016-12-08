@@ -21,4 +21,4 @@ Welcome to the Central Planning Committee's(CPC) British Columbian Trip(BCT) wik
 #Total Cost 
 ###see hotel,vehicle,ferry cost breakdowns separately in the links above
  * Price for 5 of us : $2369.26 ($330.51 + $1147.35 + $891.40)
- * Price per person : $473.85 (please be aware that this does not include food/misc/souveniers expenses. Budget another ~$200 for this)
+ * Price per person : $473.85 (please be aware that this does not include food/misc/souvenier expenses. Budget another ~$200 for this)
