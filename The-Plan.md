@@ -15,8 +15,7 @@ The next day we could organize a hike or some attraction visiting but we should 
 #Vancouver
 We'll be staying in Downtown Vancouver in the Chinatown area just off of main street. The historic Gastown neighbourhood district is really close by and so is the Port of Vancouver at Canada Place. 
  * Dec 30th
-   * 5.00pm : arrive
-   * 5.15pm : check into Patricia motel
+   * 5.00pm : arrive and check in
  * Dec 31st
  * Jan 1st
  * Jan 2nd
