@@ -12,8 +12,8 @@ NOTE: for the hotels, we are really trying to cut cost by
  * Address: 2357 Trans Canada Hwy E, Kamloops, BC V2C 4A8
  * Phone: (250) 828-8787
  * $69/night (2 beds bedroom for the 5 of us) + $69/night (1 bed for jodie & her mum) 
- * total price for 5 of us : $69 * 1.15 = $79.35
-   * price per person : $15.87
+ * total price for 5 of us : $62 * 1.15 = $71.30
+   * price per person : $14.26
 <br>
 <br>
 
@@ -56,5 +56,5 @@ NOTE: for the hotels, we are really trying to cut cost by
 <br>
 <br>
 #Grand Total
- * Price for 5 of us : $864.99
- * Price per person : $173.00 ($19.23/night)
+ * Price for 5 of us : $856.94
+ * Price per person : $171.39 ($19.05/night)
