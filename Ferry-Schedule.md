@@ -1,1 +1,1 @@
-![](https://github.com/TheAspiredOne/BCT/blob/master/Ferry_Schedule.png)
+![](https://github.com/TheAspiredOne/BCT/blob/master/Ferry_Schedule_Nanaimo_Vancouver.png)
