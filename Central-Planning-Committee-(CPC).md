@@ -1,3 +1,6 @@
+[Home](https://github.com/TheAspiredOne/BCT/wiki)
+<br><br><br>
+
 Your CPC is:
 
 ###Avery Tan, Head Executive Planner (PEP) 
@@ -11,4 +14,3 @@ Your CPC is:
 
 ###Jodie Yue
 
-[Home](https://github.com/TheAspiredOne/BCT/wiki)
