@@ -1,6 +1,5 @@
-[Home](https://github.com/TheAspiredOne/BCT/wiki)
-<br><br><br>
-
+#[Home](https://github.com/TheAspiredOne/BCT/wiki)
+<br>
 Your CPC is:
 
 ###Avery Tan, Head Executive Planner (PEP) 
