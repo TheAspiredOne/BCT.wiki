@@ -11,6 +11,7 @@ The next day we could organize a hike or some attraction visiting but we should 
 
 
 #Vancouver
+We'll be staying in Downtown Vancouver in the Chinatown area just off of main street. The historic Gastown neighbourhood district is really close by and so is the Port of Vancouver at Canada Place. 
  * Dec 30th
    * 5.00pm : arrive
    * 5.15pm : check into Patricia motel
@@ -20,6 +21,7 @@ The next day we could organize a hike or some attraction visiting but we should 
    * 7.00am : catch the 8.30am Ferry to the Island
 
 #Tofino
+We'll be staying the first 2 nights in downtown Tofino right by the harbour. For the last night, we will transfer to Ucluelet so that we will save 30min on the drive the next morning to Nanaimo.
  * Jan 2nd
    * 10.30am : arrive Nanaimo,  breakfast/food
    * 3.00pm : arrive Tofino, check into motel
