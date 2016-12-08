@@ -3,7 +3,9 @@
 NOTE: for the hotels, we are really trying to cut cost by 
  1. sneaking people in
  2. squeezing 5 people into a 2 beds bedroom
-<br><br>
+
+<br>
+<br>
 
 
 ##Star Lodge, kamloops --- 29th Dec - 30th Dec (1 night)
