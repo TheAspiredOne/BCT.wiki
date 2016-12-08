@@ -11,25 +11,25 @@ Putdown 6th @ 11.00pm
 
 
 ###Price Breakdown:
- * $287 for the car itself
+ * $274 for the car itself
  * $15/day for winter tires
  * $25/day for young driver
 
 ###Total for Car Rental
- * ((($15 + $25) * 9) + $287) * 1.05 = $679.35
- * Price per person : $135.87
+ * ((($15 + $25) * 9) + $274) * 1.05 = $665.70
+ * Price per person : $133.14
  
 ###Gas Estimates:
-Assume a vehicle with fuel economy 13.0 liters per 100 kilometers. 
+Assume a 2011 Chrysler 200 with fuel economy 11.3 liters per 100 kilometers. 
 Distance from Edmonton to Tofino according to google maps is 1441km. Roundtrip is thus ~ 3000km.
-We would then need ~390L of fuel (13.0L/1000km * 30).
+We would then need ~339L of fuel (11.3L/1000km * 30).
 Assume average cost of fuel at $1.20/L
- * Total Price for Gas : $468
- * Price per person : $93.60
+ * Total Price for Gas : $406.80
+ * Price per person : $81.36
 <br>
 <br>
 
 #Grand Total
- * Price for 5 of us : $1147.35 ($679.35 + $468)
- * Price per person : $229.47
+ * Price for 5 of us : $1072.50 ($665.70 + $406.80)
+ * Price per person : $214.50
 
