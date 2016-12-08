@@ -1,3 +1,5 @@
+#[Home](https://github.com/TheAspiredOne/BCT/wiki)
+<br>
 ##Star Lodge, kamloops --- 29th Dec - 30th Dec (1 night)
  * Address: 775 Columbia St W, Kamloops, BC V2C 1K9
  * Phone: (250) 372-8235
