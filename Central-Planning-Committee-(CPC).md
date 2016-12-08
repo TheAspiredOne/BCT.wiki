@@ -2,7 +2,7 @@
 <br>
 Your CPC is:
 
-###Avery Tan, Head Executive Planner (PEP) 
+###Avery Tan, Head Executive Planner (HEP) 
  * phone : 587-334-5050
  * email : altan@ualberta.ca
 
