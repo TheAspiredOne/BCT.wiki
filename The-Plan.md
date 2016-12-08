@@ -40,7 +40,7 @@ We'll be staying the first 2 nights in downtown Tofino right by the harbour. For
 #Kelowna
 This is the second of the 2 layovers.
 We're arriving around 5pm. It'll most likely be dark by that time.We can spend the evening exploring the town and having dinner at some charming town diner/trendy restaurant.
-The next morning, we really should leave by 8am if we are to brave through the rockies.
+The next morning, we really should leave by 8am if we are to brave through the rockies before sundown.
  * Jan 5th
    * 5.00pm : arrive and check into motel
  * Jan 6th 
