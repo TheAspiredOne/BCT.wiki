@@ -1,5 +1,5 @@
-
-
+[Home](https://github.com/TheAspiredOne/BCT/wiki)
+<br><br><br>
 29th Dec 8.00am - leave Edmonton, AB<br>
 29th Dec 5.00pm - Arrive Kamloops, BC <br>
 30th Dec 12.00pm - Leave Kamloops, BC <br>
