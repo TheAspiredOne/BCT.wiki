@@ -6,7 +6,7 @@ A roadtrip to end all roadtrips. The end goal? Righteous Might and the Attainmen
 
 [Vehicle & Gas Cost](https://github.com/TheAspiredOne/BCT/wiki/Vehicle)
 
-
+[The Plan](https://github.com/TheAspiredOne/BCT/wiki/The-Plan)
 
 [Ferry Cost](https://github.com/TheAspiredOne/BCT/wiki/Ferry-Cost)
 
