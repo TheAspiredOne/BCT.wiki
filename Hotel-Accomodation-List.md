@@ -40,3 +40,11 @@
  * $99/night
  * total price for 5 of us : $99 * 1.15 = $114
    * price per person : $22.80 
+
+
+<br>
+<br>
+<br>
+#Grand Total
+ * Price for 5 of us : $891.40
+ * Price per person : $178.28 ($22.29/night)
