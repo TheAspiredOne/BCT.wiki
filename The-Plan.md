@@ -9,6 +9,7 @@ The next day we could organize a hike or some attraction visiting but we should 
    * 5.00pm : arrive and check in
    * 5.30pm: food/exploration 
  * Dec 30th
+   * 10.00am : breakfast at 'Hello Toast!'
    * 12.00pm : depart
 
 
