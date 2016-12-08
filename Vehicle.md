@@ -21,3 +21,7 @@ Assume average cost of fuel at $1.20/L
  * Total Price for Gas : $468
  * Price per person : $93.60
 
+#Grand Total
+ * Price for 5 of us : $1147.35
+ * Price per person : $229.47
+
