@@ -1,4 +1,6 @@
-Welcome to the Central Planning Committee's(CPC) British Columbian Trip(BCT) wiki. Click on the links to browse the wiki.
+Welcome to the Central Planning Committee's(CPC) British Columbian Trip(BCT) wiki. The BCT starts the morning of the 29th Dec and we arrive back in Edmonton on the 6th of Jan.
+
+Click on the links to browse the wiki.
 
  
 [CPC/Contact](https://github.com/TheAspiredOne/BCT/wiki/Central-Planning-Committee-(CPC))
