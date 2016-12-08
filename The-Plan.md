@@ -1,5 +1,5 @@
 #[Home](https://github.com/TheAspiredOne/BCT/wiki)
-<br><br><br>
+<br><br>
 
 #Kamloops
 This is the first of the 2 layovers.
