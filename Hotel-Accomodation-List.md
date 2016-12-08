@@ -44,12 +44,12 @@ NOTE: for the hotels, we are really trying to cut cost by
 <br>
 <br>
 
-##Mission Park Inn , Kelowna --- 5th jan - 6th jan (1 night)
- * Address: 3339 Lakeshore Rd, Kelowna, BC V1W 3S9
- * Phone: (250) 762-2042
- * $99/night
- * total price for 5 of us : $99 * 1.15 = $114
-   * price per person : $22.80 
+##Hotel ZED , Kelowna --- 5th jan - 6th jan (1 night)
+ * Address: 3110 Douglas St, Victoria, BC V8Z 3K4
+ * Phone: (250) 388-4345
+ * $76.16/night
+ * total price for 5 of us : $76.16 * 1.15 = $87.59
+   * price per person : $17.52
 
 
 <br>
