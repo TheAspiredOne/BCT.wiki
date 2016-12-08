@@ -8,10 +8,10 @@ NOTE: for the hotels, we are really trying to cut cost by
 <br>
 
 
-##Ranchland Inn, Kamloops --- 29th Dec - 30th Dec (1 night)
- * Address: 2357 Trans Canada Hwy E, Kamloops, BC V2C 4A8
- * Phone: (250) 828-8787
- * $69/night (2 beds bedroom for the 5 of us) + $69/night (1 bed for jodie & her mum) 
+##Howard Johnson Downtown, Kamloops --- 29th Dec - 30th Dec (1 night)
+ * Address: 530 Columbia St, Kamloops, BC V2C 2V1
+ * Phone: (250) 372-7761
+ * $62/night (2 beds bedroom for the 5 of us) + $62/night (1 bed for jodie & her mum) 
  * total price for 5 of us : $62 * 1.15 = $71.30
    * price per person : $14.26
 <br>
