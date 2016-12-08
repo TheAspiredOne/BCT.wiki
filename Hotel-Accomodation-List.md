@@ -1,4 +1,6 @@
 ##Star Lodge, kamloops --- 29th Dec - 30th Dec (1 night)
+ * Address: 775 Columbia St W, Kamloops, BC V2C 1K9
+ * Phone: (250) 372-8235
  * $69/night (2 beds bedroom for the 5 of us) + $50/night (1 bed for jodie & her mum) 
  * total price for 5 of us : $69 * 1.15 = $79.35
    * price per person : $15.87
@@ -6,6 +8,8 @@
 <br>
 
 ##Patricia Hotel, Vancouver --- 30th dec - 2nd jan (3 nights) (reservation name under tan)
+ * Address: 403 E Hastings St, Vancouver, BC V6A 1P6
+ * Phone: (604) 255-4301
  * $139/night on new years eve, $84/night on the other days
  * total price for 5 of us : ($84*2 + $139) * 1.15 = $353.05
    * price per person : $70.61 ($23.54/night)
@@ -13,6 +17,8 @@
 <br>
 
 ##Harbourview Motel, Tofino --- 2nd Jan - 5th Jan (3 nights)
+ * Address: 542 Campbell St, Tofino, BC V0R 2Z0
+ * Phone: (250) 725-2055
  * $120/night
  * total price for 5 of us : $120 * 3 * 1.15 = $414
    * price per person : $82.80 ($27.6/night)
@@ -20,6 +26,8 @@
 <br>
 
 ##Mission Park Inn , Kelowna --- 5th jan - 6th jan (1 night)
+ * Address: 3339 Lakeshore Rd, Kelowna, BC V1W 3S9
+ * Phone: (250) 762-2042
  * $99/night
  * total price for 5 of us : $99 * 1.15 = $114
    * price per person : $22.80 
