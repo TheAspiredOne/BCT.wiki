@@ -56,5 +56,5 @@ NOTE: for the hotels, we are really trying to cut cost by
 <br>
 <br>
 #Grand Total
- * Price for 5 of us : $891.40
- * Price per person : $178.28 ($22.29/night)
+ * Price for 5 of us : $864.99
+ * Price per person : $173.00 ($19.23/night)
