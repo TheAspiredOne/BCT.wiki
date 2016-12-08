@@ -11,12 +11,14 @@
  * total price for 5 of us : ($84*2 + $139) * 1.15 = $353.05
    * price per person : $70.61 ($23.54/night)
 <br>
+
 ###harbour view hotel, tofino : 414 (includes GST)
  * 2nd Jan - 5th Jan (3 nights)
  * $120/night
  * total price for 5 of us : $120 * 3 * 1.15 = $414
    * price per person : $82.80 ($27.6/night)
 <br>
+
 ###mission park inn , kelowna : 114 (includes GST)
  * 5th jan - 6th jan (1 night)
  * $99/night
