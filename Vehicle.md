@@ -1,9 +1,14 @@
 #[Home](https://github.com/TheAspiredOne/BCT/wiki)
 <br>
 
-###Vehicle rented from Budget Rental Agency,Edmonton
+###Vehicle rented from Budget Rental Agency, 8804 Yellowhead Trail NW, Edmonton, AB T5B 1G1
 
+Model: Chrysler 200 
 Car confirmation #42623344ca1
+Pickup 29th Dec @ 7.30am
+Putdown 6th @ 11.00pm
+
+
 
 ###Price Breakdown:
  * $287 for the car itself
