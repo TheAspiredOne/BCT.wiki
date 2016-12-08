@@ -6,8 +6,6 @@ Car confirmation #42623344ca1
  * $287 for the car itself
  * $15/day for winter tires
  * $25/day for young driver
-<br>
-<br>
 
 ###Total for Car Rental
  * ((($15 + $25) * 9) + $287) * 1.05 = $679.35
@@ -20,7 +18,8 @@ We could then need ~390L of fuel (13.0L/1000km * 30)
 Assume average cost of fuel at $1.20/L
  * Total Price for Gas : $468
  * Price per person : $93.60
-
+<br>
+<br>
 #Grand Total
  * Price for 5 of us : $1147.35
  * Price per person : $229.47
