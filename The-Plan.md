@@ -25,6 +25,8 @@ The next day we could organize a hike or some attraction visiting but we should 
    * 3.00pm : arrive Tofino, check into motel
  * Jan 3rd
  * Jan 4th
+   * 9.00am : checkout of harbourview
+   * 8.00pm : check into peninsula motor inn
  * Jan 5th
    * 7.00am : leave to catch the 10.30am ferry out of Nanaimo
 
