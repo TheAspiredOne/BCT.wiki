@@ -3,7 +3,7 @@ Welcome to the Central Planning Committee's(CPC) British Columbian Trip(BCT) wik
  
 [CPC/Contact](https://github.com/TheAspiredOne/BCT/wiki/Central-Planning-Committee-(CPC))
 
-[Driving Schedule & Itinery](https://github.com/TheAspiredOne/BCT/wiki/Driving-Schedule-and-Itinery)
+[Driving Schedule/Itinery](https://github.com/TheAspiredOne/BCT/wiki/Driving-Schedule-and-Itinery)
 
 [The Plan](https://github.com/TheAspiredOne/BCT/wiki/The-Plan)
 
