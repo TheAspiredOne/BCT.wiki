@@ -16,12 +16,21 @@
 <br>
 <br>
 
-##Harbourview Motel, Tofino --- 2nd Jan - 5th Jan (3 nights)
+##Harbourview Motel, Tofino --- 2nd Jan - 5th Jan (2 nights)
  * Address: 542 Campbell St, Tofino, BC V0R 2Z0
  * Phone: (250) 725-2055
  * $120/night
- * total price for 5 of us : $120 * 3 * 1.15 = $414
-   * price per person : $82.80 ($27.6/night)
+ * total price for 5 of us : $120 * 2 * 1.15 = $276
+   * price per person : $55.20 ($27.6/night)
+<br>
+<br>
+
+##Peninsula Motor Inn, Ucluelet --- 4th Jan - 5th Jan (1 nights)
+ * Address: 1648 Peninsula Rd, Ucluelet, BC V0R 3A0
+ * Phone: (250) 726-7751
+ * $60/night
+ * total price for 5 of us : $60 * 1.15 = $69
+   * price per person : $13.80 
 <br>
 <br>
 
