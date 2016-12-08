@@ -8,7 +8,7 @@ NOTE: for the hotels, we are really trying to cut cost by
 <br>
 
 
-##Star Lodge, kamloops --- 29th Dec - 30th Dec (1 night)
+##Star Lodge, Kamloops --- 29th Dec - 30th Dec (1 night)
  * Address: 775 Columbia St W, Kamloops, BC V2C 1K9
  * Phone: (250) 372-8235
  * $69/night (2 beds bedroom for the 5 of us) + $50/night (1 bed for jodie & her mum) 
