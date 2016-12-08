@@ -1,3 +1,6 @@
+#[Home](https://github.com/TheAspiredOne/BCT/wiki)
+<br><br><br>
+
 #Kamloops
 This is the first of the 2 layovers.
 We're arriving around 5pm. It'll most likely be dark by that time. We can spend the evening exploring the town and having dinner at some charming town diner/trendy restaurant.
