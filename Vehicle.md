@@ -14,10 +14,10 @@ Car confirmation #42623344ca1
  * Price per person : $135.87
  
 ###Gas Estimates:
- Assume a vehicle with fuel economy 13.0 liters per 100 kilometers. 
- Distance from Edmonton to Tofino according to google maps is 1441km. Roundtrip is thus ~ 3000km.
- We could then need ~390L of fuel (13.0L/1000km * 30)
- Assume average cost of fuel at $1.20/L
+Assume a vehicle with fuel economy 13.0 liters per 100 kilometers. 
+Distance from Edmonton to Tofino according to google maps is 1441km. Roundtrip is thus ~ 3000km.
+We could then need ~390L of fuel (13.0L/1000km * 30)
+Assume average cost of fuel at $1.20/L
  * Total Price for Gas : $468
  * Price per person : $93.60
 
