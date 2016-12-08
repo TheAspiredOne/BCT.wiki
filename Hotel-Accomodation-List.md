@@ -19,7 +19,7 @@
    * price per person : $82.80 ($27.6/night)
 <br>
 
-###Mission Park Inn , Kelowna : 114 (includes GST)
+##Mission Park Inn , Kelowna : 114 (includes GST)
  * 5th jan - 6th jan (1 night)
  * $99/night
  * total price for 5 of us : $99 * 1.15 = $114
