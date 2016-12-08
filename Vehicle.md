@@ -20,6 +20,7 @@ Assume average cost of fuel at $1.20/L
  * Price per person : $93.60
 <br>
 <br>
+
 #Grand Total
  * Price for 5 of us : $1147.35
  * Price per person : $229.47
