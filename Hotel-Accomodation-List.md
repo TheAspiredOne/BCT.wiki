@@ -1,8 +1,7 @@
 #[Home](https://github.com/TheAspiredOne/BCT/wiki)
-<br>
 
 NOTE: for the hotels, we are really trying to cut cost by 1, sneaking people in and 2, squeezing 5 people into a 2 beds bedroom
-
+<br><br>
 ##Star Lodge, kamloops --- 29th Dec - 30th Dec (1 night)
  * Address: 775 Columbia St W, Kamloops, BC V2C 1K9
  * Phone: (250) 372-8235
