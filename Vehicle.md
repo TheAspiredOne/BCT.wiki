@@ -17,10 +17,11 @@ Putdown 6th @ 11.00pm
  * $274 for the car itself
  * $15/day for winter tires
  * $25/day for young driver
+ * $30/day for insurance
 
 ###Total for Car Rental
- * ((($15 + $25) * 9) + $274) * 1.05 = $665.70
- * Price per person : $133.14
+ * ((($15 + $25 + $30) * 9) + $274) * 1.05 = $949.20
+ * Price per person : $189.84
  
 ###Gas Estimates:
 Assume a 2011 Chrysler 200 with fuel economy 11.3 liters per 100 kilometers. 
@@ -33,6 +34,6 @@ Assume average cost of fuel at $1.20/L
 <br>
 
 #Grand Total
- * Price for 5 of us : $1072.50 ($665.70 + $406.80)
- * Price per person : $214.50
+ * Price for 5 of us : $1356.00 ($949.20 + $406.80)
+ * Price per person : $271.20
 
