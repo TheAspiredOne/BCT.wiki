@@ -2,7 +2,7 @@
 
 NOTE: for the hotels, we are really trying to cut cost by 
  1. sneaking people in
- 2. squeezing 5 people into a 2 beds bedroom (mind you, the room will have 2 queensize beds suitable for 4 people, and I have my 700 dollar sleeping bag. We just usually have to pay ~15 per person for the 3rd, 4th and 5th person)
+ 2. squeezing 5 people into a 2 beds bedroom (mind you, the room will have 2 queensize beds suitable for 4 people, and I have my 700 dollar sleeping bag. We just usually have to pay ~15 per person for the 3rd, 4th and 5th person which is what I'm trying to avoid)
 
 <br>
 <br>
