@@ -1,7 +1,7 @@
 #[Home](https://github.com/TheAspiredOne/BCT/wiki)
 <br>
 
-###Vehicle rented from Budget Rental Agency, 10016 106TH STREET NORTHWEST , Edmonton, AB T5J 1G1  
+###Vehicle rented from Budget Rental Agency, 10016 106st nw , Edmonton, AB T5J 1G1  
 
 Model: Chrysler 200 
 
