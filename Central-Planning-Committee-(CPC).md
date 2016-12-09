@@ -7,7 +7,7 @@ Your CPC is:
  * email : altan@ualberta.ca
 
 ###Sadia Anjum, Right Hand Woman (RHW)
- * phone : 587-409-2250
+ * phone : 780-916-9876
 
 ###Crystal Deng
 
