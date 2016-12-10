@@ -1,0 +1,61 @@
+29th dec leave edmonton 2pm
+30th dec arrive vancouver 8.30am
+night 1
+31st dec - vancouver
+night 2
+1st jan - leave vancouver 8am
+1st jan - arrive victoria 10.30am 
+night 3
+2nd jan - leave victoria 8am
+2nd jan - arrive tofino 1pm
+night 4
+3rd jan - tofino
+night 5
+4th jan - leave tofino 9am
+4th jan - arrive ucluelet 9.30am
+night 6
+5th jan - leave ucluelet 11.00am
+5th jan - arrive nanaimo - 1.30pm
+5th jan - leave nanaimo - 3pm
+5th jan - arrive vancouver - 5pm
+5th jan - leave vancouver - 7pm
+6th jan - arrive edmonton - 2pm
+
+29th dec leave edmonton 2pm
+30th dec arrive vancouver 8.30am
+30th dec - leave vancouver 10.30am
+30th dec - arrive victoria 12.30pm
+night 1
+
+31st jan - leave victoria 8am
+
+31st jan - arrive tofino 1pm
+
+night 2
+
+1st jan -  tofino
+
+night 3
+
+2nd jan - leave tofino 8am
+
+2nd jan - arrive ucluelet 8.30am
+
+night 4
+
+3rd jan - leave ucluelet 12pm
+
+3rd jan - arrive nanaimo 2.30pm
+
+
+3rd jan - leave nanaimo 5pm
+
+3rd jan - arrive vancouver 7pm
+
+night 5
+
+4th jan - vancouver
+
+night 6
+
+5th jan - leave vancouver 7pm
