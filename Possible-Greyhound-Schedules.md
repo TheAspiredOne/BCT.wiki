@@ -1,3 +1,4 @@
+#Schedule 1
 29th dec leave edmonton 2pm
 
 30th dec arrive vancouver 8.30am
@@ -42,7 +43,7 @@ night 6
 
 6th jan - arrive edmonton - 2pm
 
-
+#Schedule 2
 
 29th dec leave edmonton 2pm
 
