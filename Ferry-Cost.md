@@ -10,4 +10,4 @@
 
 #Total Fees: 
  * (($56.45 + (($17.20 + $0.25) * 5)) * 1.15) * 2 = $330.51
- * price per person : $66.10
+ * price per person : $66.10 ($33.05 each way)
