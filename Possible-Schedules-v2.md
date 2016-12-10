@@ -17,13 +17,11 @@
 
 2nd jan - pick up car, leave victoria 8am
 
-2nd jan - arrive tofino 1pm
+2nd jan - arrive ucluelet 8.30am (Ucluelet will serve as homebase to explore the surrouding area (tofino))
 
 **night 4**
 
-3rd jan - leave tofino - 7pm
-
-3rd jan -  arrive ucluelet 7.30pm
+3rd jan - ucluelet
 
 **night 5**
 
