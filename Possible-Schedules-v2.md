@@ -39,7 +39,7 @@
 
 5th jan - arrive vancouver - 7pm
 
-night 7
+~~night 7~~
 
 6th jan - leave vancouver - 7pm
 
