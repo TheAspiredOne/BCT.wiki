@@ -23,7 +23,7 @@ Click on the links below to browse the wiki.
 <br>
 #Grand Total Cost for the Trip
 ###see hotel,vehicle,ferry cost breakdowns separately in the links above
- * Price for 5 of us : $2543.45 ($330.51 + $1356.00 + $856.94)
+ * Price for 5 of us : $2543.45 ($330.51[ferry] + $1356.00[car/gas] + $856.94[hotel])
  * Price per person : $508.69 or $56.52/day(please be aware that this does not include food/misc/souvenir expenses.)
 
 ###How Finances will be handled:
