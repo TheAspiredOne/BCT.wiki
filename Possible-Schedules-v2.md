@@ -33,15 +33,17 @@ night 6
 
 5th jan - leave ucluelet 11.00am
 
-5th jan - arrive nanaimo - 1.30pm
+5th jan - arrive victoria - 4pm
 
-5th jan - leave nanaimo - 3pm
+5th jan - leave victoria - 5pm
 
-5th jan - arrive vancouver - 5pm
+5th jan - arrive vancouver - 7pm
 
-5th jan - leave vancouver - 7pm
+night 7
 
-6th jan - arrive edmonton - 2pm
+6th jan - leave vancouver - 7pm
+
+7th jan - arrive vancouver - 1.25pm
 
 #Schedule 2
 
