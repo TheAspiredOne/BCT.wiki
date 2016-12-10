@@ -15,7 +15,7 @@
 
 **night 3**
 
-2nd jan - leave victoria 8am
+2nd jan - pick up car, leave victoria 8am
 
 2nd jan - arrive tofino 1pm
 
