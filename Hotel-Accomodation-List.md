@@ -26,7 +26,7 @@ NOTE: for the hotels, we are really trying to cut cost by
 <br>
 <br>
 
-##Harbourview Motel, Tofino --- 2nd Jan - 5th Jan (2 nights)
+##Harbourview Motel, Tofino --- 2nd Jan - 4th Jan (2 nights)
  * Address: 542 Campbell St, Tofino, BC V0R 2Z0
  * Phone: (250) 725-2055
  * $120/night
