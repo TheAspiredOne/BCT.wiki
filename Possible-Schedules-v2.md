@@ -3,33 +3,33 @@
 
 30th dec arrive vancouver 8.30am
 
-night 1
+**night 1**
 
 31st dec - vancouver
 
-night 2
+**night 2**
 
 1st jan - leave vancouver 8am
 
 1st jan - arrive victoria 10.30am 
 
-night 3
+**night 3**
 
 2nd jan - leave victoria 8am
 
 2nd jan - arrive tofino 1pm
 
-night 4
+**night 4**
 
 3rd jan - leave tofino - 7pm
 
 3rd jan -  arrive ucluelet 7.30pm
 
-night 5
+**night 5**
 
 4th jan - ucluelet
 
-night 6
+**night 6**
 
 5th jan - leave ucluelet 11.00am
 
