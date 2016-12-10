@@ -21,13 +21,13 @@ night 3
 
 night 4
 
-3rd jan - tofino
+3rd jan - leave tofino - 7pm
+
+3rd jan -  arrive ucluelet 7.30pm
 
 night 5
 
-4th jan - leave tofino 9am
-
-4th jan - arrive ucluelet 9.30am
+4th jan - ucluelet
 
 night 6
 
