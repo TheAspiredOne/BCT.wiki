@@ -1,4 +1,8 @@
-Welcome to the Central Planning Committee's(CPC) British Columbian Trip(BCT) wiki. The BCT starts the morning of the 29th Dec and we arrive back in Edmonton on the evening of 6th Jan. The highlight of the trip is the drive through the BC heartland in the middle of winter as well as New Year's Eve in Vancouver and our stop in Tofino on Vancouver Island.
+Welcome to the Central Planning Committee's(CPC) British Columbian Trip(BCT) wiki. The BCT starts the morning of the 29th Dec and we arrive back in Edmonton on the evening of 6th Jan. 
+
+The highlights of the trip is the drive through the BC heartland in the middle of winter as well as New Year's Eve in Vancouver and our stop in Tofino on Vancouver Island.
+
+
 Click on the links below to browse the wiki.
 
  
