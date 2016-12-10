@@ -24,7 +24,7 @@ Click on the links below to browse the wiki.
 #Grand Total Cost for the Trip
 ###see hotel,vehicle,ferry cost breakdowns separately in the links above
  * Price for 5 of us : $2543.45 ($330.51 + $1356.00 + $856.94)
- * Price per person : $508.69 or $56.52/day(please be aware that this does not include food/misc/souvenir expenses. Budget another ~$200 for this)
+ * Price per person : $508.69 or $56.52/day(please be aware that this does not include food/misc/souvenir expenses.)
 
 ###How Finances will be handled:
 We will each put down a $400 deposit each. Detailed receipts and records will be kept by the CPC. At the end of the trip, the cost will be recalculated (owing to the estimates made for gas or any unforeseen change in plan or we are just found out by hotel staff sneaking 5 people into a 4 person bedroom) and any owing balance will be requested. Food and other misc expenses will be individual responsibility, obviously.
