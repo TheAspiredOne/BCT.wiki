@@ -37,11 +37,9 @@
 
 5th jan - arrive vancouver - 7pm
 
-**~~night 7~~**
+6th jan - leave vancouver - 12am
 
-6th jan - leave vancouver - 7pm
-
-7th jan - arrive vancouver - 1.25pm
+7th jan - arrive edmonton - 11.25pm
 
 #Schedule 2
 
