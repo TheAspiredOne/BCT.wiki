@@ -1,4 +1,4 @@
-#[Home](https://github.com/TheAspiredOne/BCT/wiki)
+#[Home](https://github.com/TheAspiredOne/BCT/wiki/Home-Updated)
 <br>
 
 #Vancouver
