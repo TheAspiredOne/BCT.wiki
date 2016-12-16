@@ -15,6 +15,8 @@ Click on the links below to browse the wiki.
 
 [Ferry Schedule](https://github.com/TheAspiredOne/BCT/wiki/Ferry-Schedule-Updated)
 
+[Finance Tracking](https://github.com/TheAspiredOne/BCT/wiki/FInance-Tracking)
+
 
 #Grand Total 
 Cost : $674.73 + $389.38 + $284.44 + $120.21 = $1468.76
