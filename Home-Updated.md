@@ -7,6 +7,8 @@ Click on the links below to browse the wiki.
 
 [The Plan](https://github.com/TheAspiredOne/BCT/wiki/The-Plan)
 
+[Greyhound Cost](google.com)
+
 [Hotel List & Cost](https://github.com/TheAspiredOne/BCT/wiki/Hotel-Accomodation-List)
 
 [Vehicle & Gas Cost](https://github.com/TheAspiredOne/BCT/wiki/Vehicle)
