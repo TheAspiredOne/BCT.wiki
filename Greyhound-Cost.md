@@ -1,3 +1,5 @@
+#[Home](https://github.com/TheAspiredOne/BCT/wiki/Home_Updated)
+
 ##Greyhound Bus Leaving Edmonton
  * Departure : 2.00pm on 29th December
  * Arrival : 8.30am on 30th December
