@@ -1,18 +1,6 @@
 #[Home](https://github.com/TheAspiredOne/BCT/wiki)
 <br>
 
-#Kamloops
-This is the first of the 2 layovers.
-We're arriving around 5pm. It'll most likely be dark by that time. We can spend the evening exploring the town and having dinner at some charming town diner/trendy restaurant.
-The next day we could organize a hike or some attraction visiting but we should leave Kamloops before noon. 
- * Dec 29th
-   * 5.00pm : arrive and check in
-   * 5.30pm: food/exploration 
- * Dec 30th
-   * 11.00am : breakfast at 'Hello Toast!'
-   * 12.00pm : depart
-
-
 #Vancouver
 We'll be staying in Downtown Vancouver in the Chinatown area just off of main street. The historic Gastown neighbourhood district is really close by and so is the Port of Vancouver at Canada Place. 
  * Dec 30th
@@ -36,11 +24,9 @@ We'll be staying the first 2 nights in downtown Tofino right by the harbour. For
  * Jan 5th
    * 7.30am : leave to catch the 10.30am ferry out of Nanaimo
 
-#Kelowna
-This is the second of the 2 layovers.
-We're arriving around 5pm. It'll most likely be dark by that time.We can spend the evening exploring the town and having dinner at some charming town diner/trendy restaurant.
-The next morning, we really should leave by 8am if we are to brave through the rockies before sundown.
+#Vancouver
+We'll be staying the night in Vancouver after arriving from Victoria. Our bus departs 7pm the next day on the 6th Jan
  * Jan 5th
-   * 5.00pm : arrive and check into motel
+   * 7.00pm : arrive and check into motel
  * Jan 6th 
-   * 8.00am : depart
+   * 7.00pm : depart
