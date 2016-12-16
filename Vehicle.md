@@ -19,20 +19,11 @@ Putdown 5th @ 4.00pm
  * $15/day for insurance
 
 ###Total for Car Rental
- * ($45 + $5 + $15) * 4 * 1.15 = $300
- * Price per person : $100
+ * (($45 + $5 + $15) * 4 * 1.15) - $15.56 = $284.44
+ * Price per person : $94.81
  
-###Gas Estimates:
-Assume a 2011 Chrysler 200 with fuel economy 11.3 liters per 100 kilometers. 
-Distance from Victoria to Tofino according to google maps is ~320km. Roundtrip is thus ~640km.
-We would then need ~85L of fuel (13L/100km * 640km).
-Assume average cost of fuel at $1.20/L
- * Total Price for Gas : $102
- * Price per person : $34
-<br>
-<br>
 
 #Grand Total
- * Price for 5 of us : $402 ($300 + $102)
- * Price per person : $134
+ * Price for 5 of us : $284.44
+ * Price per person : $94.81
 
