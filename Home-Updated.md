@@ -13,5 +13,5 @@ Click on the links below to browse the wiki.
 
 [Ferry Cost](https://github.com/TheAspiredOne/BCT/wiki/Ferry-Cost-v2)
 
-[Ferry Schedule](https://github.com/TheAspiredOne/BCT/wiki/Ferry-Schedule)
+[Ferry Schedule](https://github.com/TheAspiredOne/BCT/wiki/Ferry-Schedule-Updated)
 
