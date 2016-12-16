@@ -11,7 +11,7 @@ Click on the links below to browse the wiki.
 
 [Vehicle & Gas Cost](https://github.com/TheAspiredOne/BCT/wiki/Vehicle)
 
-[Ferry Cost](https://github.com/TheAspiredOne/BCT/wiki/Ferry-Cost)
+[Ferry Cost](https://github.com/TheAspiredOne/BCT/wiki/Ferry-Cost-v2)
 
 [Ferry Schedule](https://github.com/TheAspiredOne/BCT/wiki/Ferry-Schedule)
 
