@@ -3,8 +3,6 @@ Welcome to the Central Planning Committee's(CPC) British Columbian Trip(BCT) wik
 Click on the links below to browse the wiki.
 
  
-[CPC/Contact](https://github.com/TheAspiredOne/BCT/wiki/Central-Planning-Committee-(CPC))
-
 [The Plan](https://github.com/TheAspiredOne/BCT/wiki/The-Plan)
 
 [Greyhound Cost](google.com)
