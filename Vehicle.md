@@ -1,39 +1,38 @@
-#[Home](https://github.com/TheAspiredOne/BCT/wiki)
+#[Home](https://github.com/TheAspiredOne/BCT/wiki/Home-Updated)
 <br>
 
-###Vehicle rented from Budget Rental Agency, 10016 106st nw , Edmonton, AB T5J 1G1  
+###Vehicle rented from Practicar Car Rentals, 743 View St, Victoria, BC V8W 1J9
 
-Model: Chrysler 200 
+Model: 
 
-Car confirmation #42623344ca1
+Car confirmation 
 
-Pickup 29th Dec @ 7.30am
+Pickup 2nd Jan @ 8.00am
 
-Putdown 6th @ 11.00pm
+Putdown 5th @ 4.00pm
 
 
 
 ###Price Breakdown:
- * $274 for the car itself
- * $15/day for winter tires
- * $25/day for young driver
- * $30/day for insurance
+ * $45/day for the car itself
+ * $5/day for young driver
+ * $15/day for insurance
 
 ###Total for Car Rental
- * ((($15 + $25 + $30) * 9) + $274) * 1.05 = $949.20
- * Price per person : $189.84
+ * ($45 + $5 + $15) * 4 * 1.15 = $300
+ * Price per person : $100
  
 ###Gas Estimates:
 Assume a 2011 Chrysler 200 with fuel economy 11.3 liters per 100 kilometers. 
-Distance from Edmonton to Tofino according to google maps is 1441km. Roundtrip is thus ~ 3000km.
-We would then need ~339L of fuel (11.3L/1000km * 30).
+Distance from Victoria to Tofino according to google maps is ~320km. Roundtrip is thus ~640km.
+We would then need ~85L of fuel (13L/100km * 640km).
 Assume average cost of fuel at $1.20/L
- * Total Price for Gas : $406.80
- * Price per person : $81.36
+ * Total Price for Gas : $102
+ * Price per person : $34
 <br>
 <br>
 
 #Grand Total
- * Price for 5 of us : $1356.00 ($949.20 + $406.80)
- * Price per person : $271.20
+ * Price for 5 of us : $402 ($300 + $102)
+ * Price per person : $134
 
