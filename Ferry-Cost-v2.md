@@ -1,3 +1,4 @@
+[Home](https://github.com/TheAspiredOne/BCT/wiki/Home-Updated)
 ![](https://github.com/TheAspiredOne/BCT/blob/master/Ferry_Cost.png)
 
 ##Applicable Fees :
