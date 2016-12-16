@@ -18,4 +18,5 @@ Click on the links below to browse the wiki.
 
 #Grand Total 
 Cost : $674.73 + $389.38 + $402 + $120.21 = $1586.32
+
 Cost/3 = $528.78
