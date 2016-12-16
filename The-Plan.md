@@ -4,11 +4,17 @@
 #Vancouver
 We'll be staying in Downtown Vancouver in the Chinatown area just off of main street. The historic Gastown neighbourhood district is really close by and so is the Port of Vancouver at Canada Place. 
  * Dec 30th
-   * 5.00pm : arrive and check in
+   * 8.30am : arrive and check in
  * Dec 31st
  * Jan 1st
- * Jan 2nd
    * 7.00am : catch the 8.30am Ferry to the Island
+
+#Victoria
+We'll be spending the day in Victoria after arriving at 10.30am. We'll have the whole day in Victoria and we'll leave for Tofino the following morning at 8am
+ * Jan 1st
+    * 10.30am : arrive Victoria
+ * Jan 2nd
+    * 8.30am : Leave Victoria for Tofino
 
 #Tofino
 *Tofino , population 1700, is a former logging and fishing village that has become a center for ecotourism and activities such as whale watching, surfing, and camping. It is located on Clayoquot Sound, on the Pacific coast of Vancouver Island, 208 km (129 miles) west of Nanaimo. Clayoquot Sound is a UNESCO Biosphere Reserve. - wikitravel*
