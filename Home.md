@@ -1,4 +1,4 @@
-#This page is now deprecated. Please click here to be redirected to the new wiki
+#This page is now deprecated. Please click [here](https://github.com/TheAspiredOne/BCT/wiki/Home-Updated) to be redirected to the new wiki
 
 Welcome to the Central Planning Committee's(CPC) British Columbian Trip(BCT) wiki. The BCT starts the morning of the 29th Dec and we arrive back in Edmonton on the evening of 6th Jan. 
 
