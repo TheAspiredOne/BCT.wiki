@@ -12,7 +12,7 @@ Click on the links below to browse the wiki.
 
 [Driving Schedule/Itinery](https://github.com/TheAspiredOne/BCT/wiki/Driving-Schedule-and-Itinery)
 
-[The Plan](https://github.com/TheAspiredOne/BCT/wiki/The-Plan)
+[The Plan](https://github.com/TheAspiredOne/BCT/wiki/Plan)
 
 [Hotel List & Cost](https://github.com/TheAspiredOne/BCT/wiki/Hotel-Accomodation-List)
 
