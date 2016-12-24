@@ -21,4 +21,4 @@ Click on the links below to browse the wiki.
 #Grand Total 
 Cost : $674.73 + $389.38 + $284.44 + $120.21 = $1468.76
 
-Cost/3 = $489.60
+Cost/3 = $489.60 (Does NOT include food/souveniers/skiing/misc. Budget another ~200 for this!)
