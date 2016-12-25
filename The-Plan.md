@@ -10,6 +10,8 @@ Ideas:
  * Granville Island
  * Kitsilano Beach
  * Robson Street
+ * gulf of georgia cannery national historic site
+ * Fort Langley National Historic Site of Canada
 <br>
  * Dec 30th
    * 8.30am : arrive and check in
@@ -21,6 +23,7 @@ Ideas:
 We'll be spending the day in Victoria after arriving at 10.30am. We'll have the whole day in Victoria and we'll leave for Tofino the following morning at 8am
 
 Ideas:
+ * Fort Rodd Hill and Fisgard Lighthouse National Historic Sites
  * China Town
  * Inner Harbour
  * Victoria Ledge
