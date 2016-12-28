@@ -2,7 +2,6 @@
 <br>
 
 #Vancouver
-We'll be staying in Downtown Vancouver in the Chinatown area just off of main street. The historic Gastown neighbourhood district is really close by and so is the Port of Vancouver at Canada Place. 
 
 Ideas:
  * Meat & Bread restaurant
