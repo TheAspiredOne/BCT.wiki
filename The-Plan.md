@@ -7,7 +7,7 @@ We'll be staying in Downtown Vancouver in the Chinatown area just off of main st
 Ideas:
  * Meat & Bread restaurant
  * Stanley Park
- * Granville Island
+ * [Granville Island](https://github.com/TheAspiredOne/BCT/blob/master/granville_map.pdf)
  * Kitsilano Beach
  * Robson Street
  * gulf of georgia cannery national historic site
