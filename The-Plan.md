@@ -12,7 +12,7 @@ Ideas:
  * Robson Street
  * gulf of georgia cannery national historic site
  * Fort Langley National Historic Site of Canada
-<br>
+<br><br><br>
  * Dec 30th
    * 8.30am : arrive and check in
  * Dec 31st
@@ -32,6 +32,8 @@ Ideas:
  * Fort street
  * Govt street
  * Ocean Island Cafe Lounge
+<br><br><br>
+
  * Jan 1st
     * 10.30am : arrive Victoria
  * Jan 2nd
@@ -52,6 +54,8 @@ Ideas:
  * Thrift shop!
  * the crashed wwII bomber (Canso Plane Crash site)
  * fish n chop truck
+<br><br><br>
+
  * Jan 2nd
    * 10.30am : arrive Nanaimo,  breakfast/food
    * 3.00pm : arrive Ucluelet, check into motel
