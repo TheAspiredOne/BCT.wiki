@@ -15,7 +15,15 @@ Ideas:
 <br><br><br>
  * Dec 30th
    * 8.30am : arrive and check in
+   * 9.00am : morning hike from Kitsilano beach to Spanish Bank beach
+   * 12.00pm : food and wandering around granville isle
+   * 4.00pm : Robson Street/granville street
+   
  * Dec 31st
+   * 9.00am : check out lynn canyon
+   * 12.00pm: check out lighthouse park/stanley park
+   * 6.30pm : hang out at Canada Place
+   * 11.00pm : fireworks at Canada Place
  * Jan 1st
    * 7.00am : catch the 8.30am Ferry to the Island
 
@@ -35,7 +43,12 @@ Ideas:
 <br><br><br>
 
  * Jan 1st
-    * 10.30am : arrive Victoria
+    * 10.30am : arrive Victoria and leave bags at hotel
+    * 12.00pm : lunch at Chinatown
+    * 1.20pm : stroll down along the inner harbour to the Victoria Legislature
+    * 3.00pm : check out fort street and govt street
+    * 5.00pm : Chill out around downtown. Dinner at Chinatown? 
+   
  * Jan 2nd
     * 8.30am : Leave Victoria for Tofino
 
@@ -57,16 +70,26 @@ Ideas:
 <br><br><br>
 
  * Jan 2nd
-   * 10.30am : arrive Nanaimo,  breakfast/food
+   * 10.30am : arrive Nanaimo,  lunch/food at [smoking george's bbq](http://smokingeorgesbbq.com/sample-page/)
    * 3.00pm : arrive Ucluelet, check into motel
+   * 3.30pm : head to the [Amphitrite Point Lighthouse](https://www.tripadvisor.ca/Attraction_Review-g183794-d298987-Reviews-Amphitrite_Point_Lighthouse-Ucluelet_Barkley_Sound_Vancouver_Island_British_Columb.html) via the [wild pacific trail](https://www.tripadvisor.ca/Attraction_Review-g183794-d212078-Reviews-Wild_Pacific_Trail-Ucluelet_Barkley_Sound_Vancouver_Island_British_Columbia.html) and sunset there
+   * 6.00pm : drive into tofino for food and check out the town
  * Jan 3rd
+   * 9.00am : breakfast then go looking for the [downed plane](https://www.tripadvisor.ca/ShowUserReviews-g154942-d317662-r160518656-Radar_Hill-Tofino_Clayoquot_Sound_Vancouver_Island_British_Columbia.html)
+   * 12.00pm : check out schooner cove and maybe the rainforest trail
+   * dinner at wolf in the fog!!!!
  * Jan 4th
+   * chesterman beach
+   * thrift shop
+   * cloqyanyut sound
  * Jan 5th
    * 8.30am : leave to Victoria
+   * 2.00pm : visit the Fort Rodd Hill and Fisgard Lighthouse National Historic Sites at Victoria
    * 5.00pm : take the ferry out of Victoria to Vancouver
 #Vancouver
 We'll be staying the night in Vancouver after arriving from Victoria. Our bus departs 7pm the next day on the 6th Jan
  * Jan 5th
    * 7.00pm : arrive and check into motel
  * Jan 6th 
+   * 11.00am : check out the fort langley national historical site
    * 7.00pm : depart
