@@ -1,4 +1,4 @@
-#**This page is now deprecated. Please click [here](https://github.com/TheAspiredOne/BCT/wiki/Home-Updated) to be redirected to the new wiki**
+#**This page is now out of date. Please click [here](https://github.com/TheAspiredOne/BCT/wiki/Home-Updated) to be redirected to the new wiki**
 
 ***
 ***
