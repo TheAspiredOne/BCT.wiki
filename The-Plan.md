@@ -19,12 +19,17 @@ Ideas:
    * 4.00pm : Robson Street/granville street
    
  * Dec 31st
-   * 9.00am : check out lynn canyon
-   * 12.00pm: check out lighthouse park/stanley park
-   * 6.30pm : hang out at Canada Place
-   * 11.00pm : fireworks at Canada Place
+   * 9.00am : check out the Kitsilano Beach trail and maybe UBC as well as Gastown as well
+   * 11.30am: go for lunch at [x site grill and bistro](http://x-sitegrillbistro.com/locations/) at 2270 E. Hastings St. Vancouver. Meet up with Ashu, Sergei, Jodie?
+   * 1.00pm : Check out Lynn Canyon
+   * 4.00pm : do some kind of food, maybe the ultra-cheap 'The Warehouse' (
+      * Neighborhood hangout with rustic decor & sports on TV serving burgers, wings & drinks.
+      * Address: 989 Granville St, Vancouver, BC V6Z 1L3
+      * Hours: Open today · 11:30AM–2AM
+      * Phone: (604) 677-8080)
+   * 6.00pm : hang around downtown/granville street and then spend the rest of the day at Canada Place for fireworks and stuff
  * Jan 1st
-   * 7.00am : catch the 8.30am Ferry to the Island
+   * 7.00am : catch the 9.00am Ferry to the Island
 
 #Victoria
 We'll be spending the day in Victoria after arriving at 10.30am. We'll have the whole day in Victoria and we'll leave for Tofino the following morning at 8am
