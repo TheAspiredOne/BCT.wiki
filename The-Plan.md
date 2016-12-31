@@ -22,7 +22,7 @@ Ideas:
    
  * Dec 31st
    * 9.00am : check out the Kitsilano Beach trail and maybe UBC as well as Gastown as well
-   * 11.30am: go for lunch at [x site grill and bistro](http://x-sitegrillbistro.com/locations/) at 2270 E. Hastings St. Vancouver. Meet up with Ashu, Sergey, Jodie?
+   * 12.00pm: go for lunch at [x site grill and bistro](http://x-sitegrillbistro.com/locations/) at 2270 E. Hastings St. Vancouver. Meet up with Ashu, Sergey, Jodie?
    * 1.00pm : Check out Lynn Canyon
    * 4.00pm : do some kind of food, maybe the ultra-cheap 'The Warehouse' (
       * Neighborhood hangout with rustic decor & sports on TV serving burgers, wings & drinks.
