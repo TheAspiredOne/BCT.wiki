@@ -17,4 +17,4 @@
 
 ##Credit
  * Sadia : $470
- * Sadia : $5 (handed me 5 dollars at edmonton south greyhound)
+ * Sadia : $10 (handed me change)
